@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TestModel/TestModel.csproj" />
+  <Project Path="TestRepositorio/TestRepositorio.csproj" />
+  <Project Path="TestTaglio/TestTaglio.csproj" />
+  <Project Path="TestUnitTestTaglio/TestUnitTestTaglio.csproj" />
+  <Project Path="Test_Service/Test_Service.csproj" />
+</Solution>
