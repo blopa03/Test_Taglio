@@ -10,3 +10,5 @@
 /Backend/TestUnitTestTaglio/bin
 /Backend/TestUnitTestTaglio/obj
 /Frontend/dist
+/Frontend/node_modules
+/Frontend/.angular/cache
